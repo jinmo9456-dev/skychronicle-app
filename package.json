@@ -1,0 +1,21 @@
+{
+  "name": "skychronicle-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "하늘의 연대기 - Capacitor 모바일 앱 프로젝트",
+  "scripts": {
+    "cap:sync": "cap sync",
+    "cap:android": "cap open android",
+    "cap:ios": "cap open ios",
+    "add:android": "cap add android",
+    "add:ios": "cap add ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/ios": "^6.2.0"
+  }
+}

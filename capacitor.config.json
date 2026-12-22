@@ -1,0 +1,25 @@
+{
+  "appId": "com.skychronicle.game",
+  "appName": "하늘의 연대기",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "capacitor",
+    "allowNavigation": [
+      "*.supabase.co",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "cdn.jsdelivr.net",
+      "cdnjs.cloudflare.com"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#7ebdf0",
+    "allowMixedContent": false
+  },
+  "ios": {
+    "backgroundColor": "#7ebdf0",
+    "contentInset": "automatic"
+  }
+}

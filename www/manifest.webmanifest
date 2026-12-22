@@ -1,0 +1,19 @@
+{
+  "name": "하늘의 연대기",
+  "short_name": "하늘의 연대기",
+  "description": "날개 달린 두 진영이 함께하는 하늘 섬 RPG",
+  "lang": "ko",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#7ebdf0",
+  "theme_color": "#7ebdf0",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
